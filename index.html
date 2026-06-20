@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="javascripts/main.js"></script>
+    <script src="javascripts/popups.js"></script>
+    <script src="javascripts/counter.js"></script>
+    <title>Главная</title>
+</head>
+<body>
+    <div class="main-screen" style="background-color: #FFD000;">
+        <header class="main-screen_header">
+            <nav class="main-screen_nav">
+                <a href="events.html">мероприятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волонтёрство</a>
+            </nav>
+            <button class="burger-btn" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="events.html">меропри - <br>ятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волон - <br>тёрство</a>
+            </div>
+        </header>
+        <div class="main-screen_circles">
+            <span class="circle circle-1"></span>
+            <span class="circle circle-2"></span>
+            <span class="circle circle-3"></span>
+            <span class="circle circle-4"></span>
+            <span class="circle circle-5"></span>
+            <span class="circle circle-6"></span>
+            <span class="circle circle-7"></span>
+            <span class="circle circle-8"></span>
+            <span class="circle circle-9"></span>
+            <span class="circle circle-10"></span>
+            <span class="circle circle-11"></span>
+            <span class="circle circle-12"></span>
+        </div>
+        <div class="main-screen_content">
+            <div class="title-wrap">
+                <div class="main-screen_title">ОКОЛО</div>
+            </div>
+            <div class="subtitle-wrap">
+                <span class="main-screen_subtitle">музыкальный фестиваль кантри</span>
+            </div>
+        </div>
+        <div class="main-screen_footer">
+            <p>первый фестиваль, в котором смешиваются кантри и русско народная музыка</p>
+            <p>первый фестиваль, в котором смешиваются кантри и русско народная музыка</p>
+            <p>первый фестиваль, в котором смешиваются кантри и русско народная музыка</p>
+        </div>
+    </div>
+    
+    <div class="about">
+        <div class="about_text">
+            <div class="about_title">О нас</div>
+            <p class="about_desc">
+                «Кантри по-русски» — это музыкальный фестиваль,<br>
+                где создаётся уникальный сплав кантри с русской народной, казачьей, роком и шансоном.<br>
+                Ни один другой фестиваль в мире не имеет такого звучания.
+            </p>
+        </div>
+        <div class="about_bottom">
+            <div class="about_cities">
+                <div class="about_city city-1">
+                    <span>Москва (5 — 8 июля 2026)</span>
+                </div>
+                <div class="about_city city-2">
+                    <span>Казань (11 — 14 июля 2026)</span>
+                </div>
+                <div class="about_city city-3">
+                    <span>Челябинск (17 — 20 июля 2026)</span>
+                </div>
+            </div>
+            <div class="about_countdown">
+                <p class="about_countdown-label">До начала фестиваля<br>осталось:</p>
+                <div class="about_countdown-circle">
+                    <p class="days-count">25 дней</p>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn buy-tickets">Купить билет</a>
+    </div>
+    <div class="news">
+        <div class="news_title">Новости</div>
+        <div class="news_container">
+            <div class="news_content-title mobile">Всегда актуальная информация</div>
+            <div class="news_img">
+                <img src="img/news1.png">
+            </div>
+            <div class="news_content">
+                <div class="news_content-title desktop">Всегда актуальная информация</div>
+                <p class="news_content-text">
+                    Там мы выкладываем новости связанные <br class="desktop"> с мероприятиями, 
+                    а также статьи, <br class="desktop"> посвящённые исследованиям музыки и её <br class="desktop">жанров.
+                </p>
+            </div>
+        </div>
+        <a href="news.html" class="btn">Подробнее</a>
+    </div>
+    <div class="events_title">Мероприятия</div>
+    <div class="events">
+            <p class="events_desc">
+                Если у вас не получилось попасть на фестиваль, ничего страшного,
+                ведь мы также проводим мастер классы, развлекательные шоу
+                и многое другое. Ознакомьтесь с нашими другими мероприятиями.
+            </p>
+        <div class="events_body">
+            <div class="events_posters">
+                <img class="events_poster poster1" src="img/poster8.svg">
+                <img class="events_poster poster2" src="img/poster16.svg">
+                <img class="events_poster poster3" src="img/poster14.svg">
+            </div>
+        </div>
+        <a href="events.html" class="btn">Ознакомиться</a>
+    </div>
+    <div class="artists">
+        <div class="artists_title">Артисты</div>
+         <div class="artists_desc">
+            <p>Экспериментаторы своего жанра, которые готовы продемонстрировать вам то,
+            на что способен их звук. Список артистов будет дополняться,
+            следите за обновлениями. </p>
+            <a href="artists.html" class="btn">Подробнее</a>
+         </div>
+         <div class="volunteers-banner">
+            <img src="img/volunteers.png" class="banner_img desktop">
+            <img src="img/bannermobile.png" class="banner_img mobile">
+            <div class="banner_overlay"></div>
+            <div class="banner_content">
+                <div class="banner_title">Приглашаем волонтёров</div>
+                <a href="volunteer.html" class="btn">Перейти</a>
+            </div>
+        </div>
+    </div>
+    <div class="merch">
+        <div class="merch_title">Мерч</div>
+        <div class="merch-container">
+            <div class="merch-cards">
+                <img src="img/merch5.png" class="merch-card">
+                <img src="img/merch4.png" class="merch-card">
+                <img src="img/merch6.png" class="merch-card">
+            </div>
+            <a href="shop.html" class="btn">Ознакомиться</a>
+        </div>
+    </div>
+    <div class="pre-footer">
+        <p>Фестиваль для путешественников со всего мира, ищущих уникальный сплав культур <span class="desktop">и теплую атмосферу</span>, ждёт тебя.</p>
+    </div>
+    <div class="footer">
+        <div class="footer_col">
+            <p class="footer_label">Следите за нами:</p>
+            <div class="footer_socials">
+                <img src="img/tg.png">
+                <img src="img/ok.png">
+                <img src="img/vk.png">
+            </div>
+        </div>
+
+        <div class="footer_col">
+            <p class="footer_label">Связаться:</p>
+            <p class="footer_text">+79674460907</p>
+            <p class="footer_text">sh.barb@icloud.com</p>
+        </div>
+
+        <div class="footer_col">
+            <p class="footer_label">Автор:</p>
+            <p class="footer_text">Шарикова Варвара</p>
+        </div>
+    </div>
+    <div id="popup-tickets" class="popup-overlay">
+        <div class="popup-container">
+        <div class="popup-title">БИЛЕТЫ</div>
+            <div class="popup-form">
+                <div class="form-group">
+                    <label class="form-label">Выберите мероприятие</label>
+                    <select class="form-select">
+                        <option disabled selected hidden></option>
+                        <option>Москва (5 — 8 июля 2026)</option>
+                        <option>Казань (11 — 14 июля 2026)</option>
+                        <option>Челябинск (17 — 20 июля 2026)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <p class="form-label">Количество билетов</p>
+                    <div class="quantity-counter">
+                    <button type="button" class="counter-btn">-</button>
+                    <span class="counter-input">1</span>
+                    <button type="button" class="counter-btn">+</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <p class="form-label">Введите вашу почту</p>
+                    <input type="email" class="form-input">
+                </div>
+                <p class="checkbox-label">
+                    <input type="checkbox" class="checkbox-custom">
+                    <span class="checkbox-text">Я согласен с обработкой персональных данных</span>
+                </p>
+                <div class="popup-btn send">
+                <p>Купить</p>
+                </div>
+                <p class="form-note">*Уже отправили вам письмо с формой для оплаты билетов.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

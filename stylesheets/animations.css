@@ -1,0 +1,23 @@
+@keyframes stroka {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes circles {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(5%, -11%);
+  }
+  66% {
+    transform: translate(1%, 8%) scale(0.98);
+  }
+  100% {
+    transform: translate(-5%, -2%) scale(1);
+  }
+}

@@ -1,0 +1,8 @@
+@font-face {
+    src: url("../fonts/CoFo/CoFoGothic-Regular-Trial.otf") format("opentype"); 
+    font-family: "CoFoGothicRegular";
+}  
+@font-face {
+    src: url("../fonts/CoFo/CoFoGothic-Medium-Trial.otf") format("opentype"); 
+    font-family: "CoFoGothicMedium";
+}  

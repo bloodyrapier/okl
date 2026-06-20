@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="javascripts/main.js"></script>
+    <script src="javascripts/popups.js"></script>
+    <title>Волонтёрство</title>
+</head>
+<body>
+    <div class="main-screen" style="background-color: #617D52;">
+             <header class="main-screen_header">
+            <nav class="main-screen_nav">
+                <a href="events.html">мероприятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волонтёрство</a>
+            </nav>
+            <button class="burger-btn" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="events.html">меропри - <br>ятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волон - <br>тёрство</a>
+            </div>
+        </header>
+        <div class="main-screen_circles">
+            <span class="circle_darkyellow circle-1"></span>
+            <span class="circle_darkyellow circle-2"></span>
+            <span class="circle_darkyellow circle-3"></span>
+            <span class="circle_darkyellow circle-4"></span>
+            <span class="circle_darkyellow circle-5"></span>
+            <span class="circle_darkyellow circle-6"></span>
+            <span class="circle_darkyellow circle-7"></span>
+            <span class="circle_darkyellow circle-8"></span>
+            <span class="circle_darkyellow circle-9"></span>
+            <span class="circle_darkyellow circle-10"></span>
+            <span class="circle_darkyellow circle-11"></span>
+            <span class="circle_darkyellow circle-12"></span>
+            <span class="circle_darkyellow circle-13"></span>
+        </div>
+        <div class="main-screen_content">
+            <div class="title-wrap voltitle">
+                <div class="main-screen_title vol-title">Волонтёрство</div>
+            </div>
+            <div class="volsubtitle-wrap">
+                <span class="main-screen_subtitle">помогай нам становится лучше</span>
+            </div>
+        </div>
+    </div>
+<div class="volunteers">
+    <div class="volunteers_title">Набор волонтеров <br class="mobile"> на 2026 <span class="mobile">год</span></div>
+    <div class="volunteers_body">
+        <p class="volunteers_desc">
+            Спасибо, что ты уже готов стать волонтером
+            нашего фестиваля в этом году. Анкета уже
+            открыта, выбирай направление работы —
+            мы очень ждём тебя!
+        </p>
+        <img src="img/vol1.png" class="volunteers_img">
+    </div>
+</div>
+<div class="volunteers">
+    <div class="vol-cards">
+        <div class="vol-card">
+            <div class="vol_title">Даты сборов</div>
+            <img src="img/vol2.png" class="vol-card_img desktop">
+            <img src="img/vol4.png" class="vol-card_img mobile">
+            <div class="vol_text">
+                <p>Москва: 4 — 9 июля 2026</p>
+                <p>Казань: 10 — 15 июля 2026</p>
+                <p>Челябинск: 16 — 21 июля 2026</p>
+            </div>
+        </div>
+        <div class="vol-card right-mobile">
+            <div class="vol_title">Мы предлагаем <br class="mobile">волонтёрам</div>
+            <img src="img/vol3.png" class="vol-card_img">
+            <div class="vol_text">
+                <p>• бесплатный билет на наш <br class="mobile"> фестиваль</p>
+                <p>• бесплатное (и вкусное!) питание</p>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="vol-form">
+        <p>Если хочешь попробовать себя в роли <br class="mobile"> волонтёра <span class="desktop">на фестивале</span>, заполняй анкету и наши <br class="mobile"> сотрудники свяжутся с тобой!</p>
+        <a href="#" class="btn open-anketa">К анкете</a>
+    </div>
+    <div class="footer">
+        <div class="footer_col">
+            <p class="footer_label">Следите за нами:</p>
+            <div class="footer_socials">
+                <img src="img/tg.png">
+                <img src="img/ok.png">
+                <img src="img/vk.png">
+            </div>
+        </div>
+        <div class="footer_col">
+            <p class="footer_label">Связаться:</p>
+            <p class="footer_text">+79674460907</p>
+            <p class="footer_text">sh.barb@icloud.com</p>
+        </div>
+
+        <div class="footer_col">
+            <p class="footer_label">Автор:</p>
+            <p class="footer_text">Шарикова Варвара</p>
+        </div>
+    </div>
+<div id="popup-tickets" class="popup-overlay">
+  <div class="popup-container">
+    <div class="popup-title">БИЛЕТЫ</div>
+    <div class="popup-form">
+      <div class="form-group">
+        <label class="form-label">Выберите мероприятие</label>
+          <select class="form-select">
+            <option disabled selected hidden></option>
+            <option>Москва (5 — 8 июля 2026)</option>
+            <option>Казань (11 — 14 июля 2026)</option>
+            <option>Челябинск (17 — 20 июля 2026)</option>
+          </select>
+      </div>
+      <div class="form-group">
+        <p class="form-label">Количество билетов</p>
+        <div class="quantity-counter">
+          <button type="button" class="counter-btn">-</button>
+          <span class="counter-input">1</span>
+          <button type="button" class="counter-btn">+</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <p class="form-label">Введите вашу почту</p>
+        <input type="email" class="form-input">
+      </div>
+      <p class="checkbox-label">
+        <input type="checkbox" class="checkbox-custom">
+        <span class="checkbox-text">Я согласен с обработкой персональных данных</span>
+      </p>
+        <div class="popup-btn send">
+        <p>Купить</p>
+        </div>
+      <p class="form-note">*Уже отправили вам письмо с формой для оплаты билетов.</p>
+    </div>
+  </div>
+</div>
+<div id="popup-anketa" class="popup-overlay">
+  <div class="popup-container">
+    <div class="popup-title">АНКЕТА ВОЛОНТЁРАМ</div>
+    <div class="popup-form">
+      <div class="form-group">
+        <p class="form-label">Как вас зовут?</p>
+        <input type="text" class="form-input">
+      </div>
+      <div class="form-group">
+        <p class="form-label">Сколько вам лет?</p>
+        <input type="text" class="form-input age">
+      </div>
+      <div class="form-group">
+        <p class="form-label">Введите ваш номер телефона</p>
+        <input type="text" class="form-input">
+      </div>
+      <p class="checkbox-label">
+        <input type="checkbox" class="checkbox-custom">
+        <span class="checkbox-text">Я согласен с обработкой персональных данных</span>
+      </p>
+        <div class="popup-btn send">
+        <p>Отправить анкету</p>
+        </div>
+      <p class="form-note">*Уже отправили вам сообщение с информацией, скоро наш сотрудник с вами свяжется. </p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

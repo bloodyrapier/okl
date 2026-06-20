@@ -1,0 +1,929 @@
+@media screen and (max-width: 414px) {
+    /* главная и общие стили */
+    .desktop{
+        display: none;
+    }
+    .mobile{
+        display: inline;
+    }
+    .right-mobile{
+        display: flex;
+        align-self: flex-end;
+    }
+    .main-screen_header {
+        justify-content: flex-end;
+        padding: 3vw;
+    }
+    .main-screen_nav {
+        display: none;
+    }
+    .burger-btn {
+        display: flex;
+        position: fixed;
+        top: 3vw;
+        right: 3vw;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 9px;
+        width: 69px;
+        height: 69px;
+        background: #000;
+        border: none;
+        border-radius: 4px;
+        z-index: 10;
+    }
+    .burger-btn span {
+        width: 44.52px;
+        height: 5.56px;
+        background: #fff;
+        transition: 0.25s;
+        border-radius: 1.11px;
+    }
+    .burger-btn.open span:nth-child(1) { transform: translateY(17px) rotate(45deg); }
+    .burger-btn.open span:nth-child(2) { opacity: 0; }
+    .burger-btn.open span:nth-child(3) { transform: translateY(-13px) rotate(-45deg);}
+
+    .mobile-menu {
+        position: fixed;
+        top: 96px;
+        right: 3%;
+        width: 69px;
+        height: 302px;
+        background: #000;
+        flex-direction: column;
+        justify-content: center;
+        box-sizing: border-box;
+        gap: 20px;
+        padding: 2px;
+        z-index: 10;
+        transform: translateX(150%);
+        transition: transform 0.3s ease;
+        display: flex;
+        border-radius: 4px;
+    }
+    .mobile-menu.open {
+        transform: translateX(0);
+    }
+    .mobile-menu a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        line-height: 1.2;
+        font-family: 'CoFoGothicMedium';
+        letter-spacing: 0.2px;
+        text-align: center;
+        word-break: break-word;
+        width: 100%;
+    }
+    .circle, .circle_orange, .circle_darkyellow { 
+        width: 14.5vw; 
+        height: 14.5vw;
+    }
+
+    .circle-1 { top: 8%;  left: 6%; animation-delay: 0s;   }
+    .circle-2 { top: 1%;  left: 55%; animation-delay: 0.3s; }
+    .circle-3 { top: 18%; left: 30%; animation-delay: 0.6s; }
+    .circle-4 { top: 14%; left: 78%; animation-delay: 0.9s; }
+    .circle-5 { top: 28%; left: 5%; animation-delay: 1.2s; }
+    .circle-6 { top: 38%; left: 33%; animation-delay: 1.5s; }
+    .circle-7 { top: 56%; left: 8%; animation-delay: 1.2s; }
+    .circle-8 { top: 52%; left: 61%; animation-delay: 0.5s; }
+    .circle-9 { top: 68%; left: 20%; animation-delay: 1.4s; }
+    .circle-10 { top: 72%; left: 55%; animation-delay: 0.2s; }
+    .circle-11 { top: 82%; left: 5%; animation-delay: 1.1s; }
+    .circle-12 { top: 85%; left: 80%; animation-delay: 1.3s; }
+
+    .circle-13 {top: 87%; left: 85%; animation-delay: 1.3s; }
+    .circle-14 {top: 29%; left: 19%; animation-delay: 0s; }
+    .circle-15 {top: 11%; left: 8%; animation-delay: 0.3s; }
+    .circle-16 {top: 14%; left: 39%; animation-delay: 0.6s; }
+    .circle-17 {top: 10%; left: 82%; animation-delay: 0.9s; }
+    .circle-18 {top: 32%; left: 60%; animation-delay: 1.2s; }
+    .circle-19 {top: 43%; left: 3%; animation-delay: 1.5s; }
+    .circle-20 {top: 68%; left: 15%; animation-delay: 1.2s; }
+    .circle-21 {top: 70%; left: 41%; animation-delay: 0.5s; }
+    .circle-22 {top: 55%; left: 62%; animation-delay: 1.4s; }
+    .circle-23 {top: 39%; left: 90%; animation-delay: 0.2s; }
+    .circle-24 {top: 84%; left: 12%; animation-delay: 1.1s; }
+    .circle-25 {top: 80%; left: 68%; animation-delay: 1.3s; }
+    .circle-26 {top: 94%; left: 37%; animation-delay: 0.5s; }
+    
+    .circle_orange.circle-1 { top: 3%;  left: 62%; animation-delay: 0.6s; }
+    .circle_orange.circle-2 { top: 14%; left: 8%; animation-delay: 1.3s; }
+    .circle_orange.circle-3 { top: 18%; left: 70%; animation-delay: 0.6s; }
+    .circle_orange.circle-4 { top: 8%; left: 35%; animation-delay: 0.9s; }
+    .circle_orange.circle-5 { top: 26%; left: 19%; animation-delay: 1.2s; }
+    .circle_orange.circle-6 { top: 57%; left: 13%; animation-delay: 1.3s; }
+    .circle_orange.circle-7 { top: 40%; left: 55%; animation-delay: 0.5s; }
+    .circle_orange.circle-8 { top: 68%; left: 45%; animation-delay: 0.5s; }
+    .circle_orange.circle-9 { top: 75%; left: 70%; animation-delay: 1.2s; }
+    .circle_orange.circle-10 { top: 52%; left:87%; animation-delay: 0.7s; }
+    .circle_orange.circle-11 { top: 80%; left: 13%; animation-delay: 1.1s; }
+    .circle_orange.circle-12 { top: 86%; left: 77%; animation-delay: 0.3s; }
+
+    .circle_orange.circle-13 { top: 92%; left: 35%; animation-delay: 0.5s; }
+    .circle_orange.circle-14 { top: 3%;  left: 62%; animation-delay: 0.6s; }
+    .circle_orange.circle-15 { top: 5%; left: -4%; animation-delay: 1.3s; }
+    .circle_orange.circle-16 { top: 18%; left: 70%; animation-delay: 0.6s; }
+    .circle_orange.circle-17 { top: 30%; left: 95%; animation-delay: 0.9s; }
+    .circle_orange.circle-18 { top: 20%; left: 19%; animation-delay: 1.2s; }
+    .circle_orange.circle-19 { top: 41%; left: 1%; animation-delay: 1.3s; }
+    .circle_orange.circle-20 { top: 42%; left: 30%; animation-delay: 0.5s; }
+    .circle_orange.circle-21 { top: 65%; left: 25%; animation-delay: 0.5s; }
+    .circle_orange.circle-22 { top: 75%; left: 70%; animation-delay: 1.2s; }
+    .circle_orange.circle-23 { top: 55%; left:85%; animation-delay: 0.7s; }
+    .circle_orange.circle-24 { top: 80%; left: 5%; animation-delay: 1.1s; }
+    .circle_orange.circle-25 { top: 90%; left: 78%; animation-delay: 1.1s; }
+
+    .circle_darkyellow.circle-1 {top: 10%; left: 2%; animation-delay: 0.6s; }
+    .circle_darkyellow.circle-2 {top: 2%; left: 25%; animation-delay: 1.3s; }
+    .circle_darkyellow.circle-3 {top: 38%; left: 36%; animation-delay: 0.6s; }
+    .circle_darkyellow.circle-4 {top: 10%; left: 56%; animation-delay: 0.9s; }
+    .circle_darkyellow.circle-5 {top: 90%; left: 30%; animation-delay: 1.2s; }
+    .circle_darkyellow.circle-6 {top: 45%; left: 0;animation-delay: 1.3s;  }
+    .circle_darkyellow.circle-7 {top: 60%; left: 22%;animation-delay: 0.5s;}
+    .circle_darkyellow.circle-8 {top: 28%; left: 82%; animation-delay: 0.5s; }
+    .circle_darkyellow.circle-9 {top: 72%; left: 80%; animation-delay: 1.2s; }
+    .circle_darkyellow.circle-10 {top: 52%; left: 89%; animation-delay: 0.7s; }
+    .circle_darkyellow.circle-11 {top: 69%; left: 1%; animation-delay: 1.1s; }
+    .circle_darkyellow.circle-12 {top: 76%; left: 44%; animation-delay: 0.3s; } 
+    .circle_darkyellow.circle-13 {top: 86%; left: 75%; animation-delay: 0.3s; } 
+
+    .title-wrap {
+        padding: 3vw 2.5vw;
+        border-radius: 1vw;
+    }
+    .main-screen_title {
+        font-size: 24vw;
+    }
+
+    .subtitle-wrap {
+        background-color: #000;
+        transform: rotate(16.28deg);
+        padding: 2vw;
+        border-radius: 1vw;
+        position: absolute;
+        top: 23vw;
+        right: 10%
+    }
+
+    .main-screen_subtitle {
+        color: #fff;
+        font-size: 4.5vw;
+    }
+    .main-screen_footer {
+        background-color: #FF4800;
+        text-align: center;
+        padding: 3vw 0;
+    }
+    .main-screen_footer p {
+        font-size: 4.8vw;
+        font-family: 'CoFoGothicMedium';
+        text-wrap: nowrap;
+        padding-top: 1%;
+    }
+    .about, .news, .events,
+    .artists, .merch, .artists-container,
+    .volunteers, .merch-box {
+        padding: 0 4%;
+    }
+    
+    .about_text{
+        align-items: center;
+    }
+    .about_title, .news_title,
+    .events_title {
+        font-size: 9vw;
+        margin: 25% 0 10%;
+    }
+    .about_desc {
+        font-size: 3.5vw;
+        line-height: 1.2;
+        margin: 0 0 30%;
+    }
+    .about_bottom{
+        display: flex;
+        flex-direction: column;
+    }
+    .about_cities {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about_city {
+        padding: 4.5vw 5.5vw;
+        font-size: 4.9vw;
+        border-radius: 1vw;
+        font-family: 'CoFoGothicMedium';
+    }
+
+    .city-1 {
+        transform: rotate(-6.23deg);
+        margin-top: 0;
+    }
+
+    .city-2 {
+        transform: rotate(6.53deg);
+        margin-top: 6%;
+    }
+
+    .city-3 {
+        transform: rotate(-1.61deg);
+        margin-top: 5%;
+    }
+
+    .about_countdown {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10% 0 5%;
+        border-radius: 1vw;
+    }
+    .about_countdown-label {
+        font-size: 4.9vw;
+        padding-top: 5%;
+    }
+    .about_countdown-circle {
+        border-radius: 50%;
+        width: 44vw;
+        height: 44vw;
+        margin: 5% 0;
+    }
+
+    .days-count {
+        font-size: 9vw;
+        color: #fff;
+    }
+    .btn {
+        padding: 2.8vw 0;
+        font-size: 4.9vw;
+        border-radius: 1vw;
+        width: 77%;
+    }
+    .news{
+        align-items: center;
+    }
+    .news_container{
+        flex-direction: column;
+    }
+    .news_img{
+        width: 100%;
+    }
+    .news_content{
+        width: 100%;
+    }
+    .news_content-title{
+        font-size: 4.9vw;
+        padding: 20% 0 3%;
+    }
+    .news_content-text{
+        font-size: 3.5vw;
+        width: 60%;
+    }
+    .events_desc {
+        font-size: 3.5vw;
+        color: #000;
+        line-height: 1.2;
+        align-self: flex-start;
+        width: 60%;
+    }
+    .events_posters{
+        display: flex;
+        flex-direction: column;
+        padding: 5% 0;
+        align-items: stretch;
+        gap: 6vw;
+    }
+    .events_poster {
+        width: 60vw;
+    }
+    .poster1{
+        transform: translateY(0);
+    }
+    .poster2{
+        align-self: flex-end
+    }
+    .poster3{
+        transform: translateY(0);
+    }
+    .artists_title{
+        font-size: 9vw;
+        margin: 25% 0 10%;
+        justify-content: flex-start;
+    }
+    .artists_desc{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .artists_desc p{
+        font-size: 3.5vw;
+        line-height: 1.2;
+        margin-bottom: 5%;
+    }
+    .volunteers-banner {
+        margin: 20% 0;
+        height: 110vw;
+    }
+
+    .banner_content {
+        gap: 63%;
+        padding: 0;
+    }
+
+    .banner_title {
+        font-size: 9vw;
+        color: #000;
+        text-align: center;
+        width: 100%;
+        line-height: 1.2;
+    }
+    .merch_title{
+        font-size: 9vw;
+        margin: 0 0 8%;
+        line-height: 1.3;
+    }
+    .merch-cards {
+        display: flex;
+        gap: 4vw;
+        width: 100%;
+        overflow-x: scroll;
+        margin: 0 0 6%;
+        scrollbar-width: none;
+        box-sizing: border-box;
+    }
+    .merch-cards::-webkit-scrollbar {
+        display: none;
+    }
+    .merch-card {
+        flex: 0 0 60vw;
+        scroll-snap-align: start;
+    }
+    .pre-footer{
+        width: 100%;
+        margin: 40% 0;
+    }
+    .pre-footer p{
+        font-size: 3.5vw;
+        width: 100%;
+        line-height: 1.5;
+    }
+
+    /* мероприятия */
+
+    .eventtitle{
+        transform: rotate(23.96deg);
+    }
+    .event_title{
+        font-size: 16vw;
+    }
+    .eventsubtitle-wrap {
+        padding: 2vw;
+        border-radius: 1vw;
+        transform: rotate(-4.2deg);
+        position: absolute;
+        bottom: 24.5vw;
+        right: 6%;
+    }
+    .event-title{
+        display: flex;
+        justify-content: flex-start;
+        font-size: 9vw;
+        font-family: 'CoFoGothicMedium';
+        padding: 15% 0;
+    }
+    .events-container{
+        padding: 0 4%;
+        display: flex;
+        flex-direction: column;
+        justify-content:flex-start;
+        align-items: stretch;
+    }
+    .event-content{
+        display: flex;
+        flex-direction: column;
+    }
+    .events-container .btn {
+        align-self: center;
+        margin: 10% 0;
+    }
+    .poster4, .poster6, .poster13, .poster15,
+    .poster16, .poster18, .poster10, .poster12{
+        transform: translateY(0%);
+    }
+    .event-content img{
+        width: 55.5vw;
+    }
+
+    .poster5, .poster7, .poster9, .poster16, .poster10,
+    .poster12, .poster14{
+        align-self: flex-end
+    }
+    .poster18{
+        order: 1;
+    }
+    .poster17{
+        order: 3;
+    }
+    .poster16{
+        order: 2;
+    }
+    .merch-ad{
+       padding: 30% 4% 45%;
+    }
+
+    /* артисты */
+
+    .artiststitle{
+        transform: rotate(-15.61deg);
+    }
+    .artistsubtitle-wrap {
+        background-color: #000;
+        padding: 2vw;
+        border-radius: 1vw;
+        transform: rotate(-3.3deg);
+        top: 24vw;
+        right: 8%;
+    }
+    .artists_title{
+        font-size: 9vw;
+    }
+    .artists-container .btn {
+        align-self: center;
+    }
+    .artists_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4vw;
+    }
+    .artist img {
+        width: 100%;
+    }
+    .artist p {
+        font-size: 3.4vw;
+        margin-top: 2%;
+    }
+
+    /* волонтерство */
+
+    .voltitle{
+        transform: rotate(31.4deg);
+        border-radius: 1vw;
+    }
+    .vol-title{
+        font-size: 16.5vw;
+    }
+    .volsubtitle-wrap{
+        padding: 2vw;
+        border-radius: 1vw;
+        transform: rotate(8.3deg);
+        top: 27vw;
+        left: 37.5%;
+    }
+    .volunteers_title{
+        font-size: 9vw;
+        font-family: 'CoFoGothicMedium';
+        justify-content: flex-start;
+        margin: 5% 0 2%;
+    }
+    .volunteers_body{
+        flex-direction: column;
+    }
+    .volunteers_img {
+        width: 100%;
+        order: 1;
+    }
+    .volunteers_desc {
+        font-size: 3.5vw;
+        line-height: auto;
+        margin: 2% 0;
+        width: 100%;
+        order: 2;
+    }
+    .vol-cards{
+        flex-direction: column;
+        gap: 12vw;
+        padding-top: 10%;
+    }
+        
+    .vol-card {
+        padding: 3.5vw;
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+        border-radius: 1vw;
+        width: 65%;
+    }
+    .vol-card_img{
+        width: 100%;
+    }
+    .vol_title {
+        font-size: 4.5vw;
+    }
+
+    .vol_text {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3vw;
+    }
+    .vol_text p {
+        font-size: 3.3vw;
+    }
+    .vol-form{
+        padding: 0 0 35%;
+    }
+    .vol-form p{
+        font-size: 4.8vw;
+        width: 100%;
+        line-height: 1.5;
+        margin: 25% 0 5%;
+    }
+
+     /* магаз */
+
+    .special{
+        display: none;
+    }
+    .shopsubtitle-wrap {
+        padding: 2vw;
+        border-radius: 1vw;
+        top: -32vw;
+        right: 2%;
+    }
+    .merch-title{
+        font-size: 9vw;
+        padding: 15% 0 12%;
+    }
+    .merch_grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 12vw;
+    }
+    .merch_grid.merch_item{
+        order: 1;
+    }
+    .merch-box{
+        padding-top: 12vw;
+    }
+    .merch_item p.right{
+        display: flex;
+        justify-content: left;
+    }
+    .merch_item p {
+        font-size: 3.5vw;
+        padding-top: 2vw;
+        letter-spacing: 2%;
+        color: #000;
+    }
+    .shop_footer{
+        padding: 3vw;
+        margin: 30% 0;
+    }
+    .shop_footer p {
+        font-size: 4.8vw;
+        font-family: 'CoFoGothicMedium';
+        text-wrap: nowrap;
+    }
+
+    /* новости */
+    .newssubtitle-wrap {
+        padding: 2vw;
+        border-radius: 1vw;
+        transform: rotate(18.24deg);
+        top: 20vw;
+        left: 0;
+    }
+    .news_content{
+        display: contents;
+    }
+    .news_img2{
+        width: 100%;
+        height: 60vw;
+        border-radius: 1vw;
+        background-position-y: 10%;
+        order: 2;
+    }
+    .news-text{
+        width: 100%;
+        font-size: 4vw;
+        order: 3;
+        padding-top: 3%;
+    }
+    .research {
+        margin: 10% 4% 10%;
+        gap: 0.5vw;
+    }
+
+    .research_title {
+        font-size: 4.9vw;
+        padding-top: 1.5vw;
+    }
+
+    .research_content {
+        width: 95%;
+    }
+
+    .research_img {
+        width: 100%;
+    }
+
+    .research_caption {
+        font-size: 3.4vw;
+        line-height: 1.3;
+        color: #fff;
+        text-align: center;
+        width: 100%;
+        text-wrap: nowrap;
+    }
+    .ad{
+        padding: 15% 4% 35%;
+    }
+    .ad_title{
+        font-size: 9vw;
+        margin: 0 0 4%;
+    }
+    .subscribe{
+        gap: 3vw;
+    }
+    .subscribe p{
+        font-size: 4.8vw;
+        line-height: 1.4;
+    }
+    .subscribe img{
+        width: 8.5vw;
+        height: 8.5vw;
+    }
+
+    /* 404 */
+
+    .error-screen_title {
+        font-size: 42vw;
+        border-radius: 1vw;
+        padding: 3vw 5vw;
+    }
+
+    .errorsubtitle-wrap1, .errorsubtitle-wrap2,
+    .errorsubtitle-wrap3 {
+        padding: 3vw;
+        border-radius: 1vw;
+    }
+    .errorsubtitle-wrap1 {
+        transform: rotate(-7.6deg);
+        bottom: 32vw;
+        left: 2%
+    }
+    .errorsubtitle-wrap2 {
+        transform: rotate(39.8deg);
+        top: 40vw;
+        left: -4%;
+    }
+    .errorsubtitle-wrap3 {
+        transform: rotate(-13deg);
+        top: 33vw;
+        right: 1%
+    }
+    .error-screen_subtitle {
+        font-size: 4.9vw;
+    }
+
+    /* футер */
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        background: #000;
+        padding: 15% 5%;
+        gap: 2vw;
+    }
+
+    .footer_col {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3vw;
+        color: #fff;
+    }
+
+    .footer_label, .footer_text {
+        font-size: 3.6vw;
+        line-height: 1.4;
+    }
+    .footer_label{
+        padding-bottom: 10%;
+    }
+    .footer_socials {
+        padding: 15% 0 0;
+    }
+    .footer_socials img{
+        width: 6.6vw;
+    }
+
+
+     /* попапы */
+
+    .popup-container {
+        width: 95%;
+        height: 144vw;
+        padding: 5vw 3vw;
+        border-radius: 1vw;
+    }
+    .popup-title {
+        text-align: center;
+        font-size: 8vw;
+        margin-bottom: 8vw;
+    }
+    .popup-form {
+        display: flex;
+        flex-direction: column;
+        gap: 7vw;
+    }
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 1vw;
+    }
+
+    .form-label {
+        font-size: 6vw;
+    }
+    .form-input,
+    .form-select {
+        width:100%;
+        height: 10vw;
+        font-size: 5vw;
+        border-radius: 1vw;
+        padding: 0 2vw;
+    }
+    .form-select {
+        background-position: right 2vw center;
+        background-size: 7vw;
+        width: 100%;
+        border-radius: 1vw;
+    }
+    .quantity-counter {
+        height: 10vw;
+        border-radius: 1vw;
+    }
+    .counter-btn {
+        font-size: 6vw;
+        width: 10vw;
+        height: 100%;
+    }
+
+    .counter-input {
+        width: 4vw;
+        font-size: 6vw;
+    }
+
+    .checkbox-label {
+        gap: 3vw;
+    }
+
+    .checkbox-custom {
+        width: 9vw;
+        height: 9vw;
+        margin: 0;
+        border-radius: 1vw;
+    }
+    .popup-btn p{
+        font-size: 8vw;
+        width: 75%;
+        padding: 2vw 5vw;
+        border-radius: 1vw;
+    }
+    .checkbox-text {
+        font-size: 4vw;
+    }
+    .form-note {
+        font-size: 4vw;
+    }
+}
+
+@media screen and (min-width: 415px) and (max-width: 768px)  {
+    .circle, .circle_orange, .circle_darkyellow { 
+        width: 9.5vw; 
+        height: 9.5vw;
+    }
+    .main-screen_nav {
+        padding: 2vw 3vw;
+    }
+    .main-screen_nav a {
+        font-size: 2.4vw;
+    }
+    .main-screen_title {
+        font-size: 16vw;
+    }
+    .main-screen_subtitle {
+        font-size: 2.6vw;
+    }
+    .subtitle-wrap {
+        padding: 1vw 1.5vw;
+        top: 12.2vw;
+        right: 7%
+    }
+    .main-screen_footer p {
+        font-size: 3vw;
+    }
+    .about_desc {
+        font-size: 2.2vw;
+    }
+    .news_content-title {
+        font-size: 3.2vw;
+    }
+    .news_content-text {
+        font-size: 2.2vw;
+        width: 100%;
+    }
+    .events_desc{
+        font-size: 2.2vw;
+    }
+    .artists_desc p {
+        font-size: 2.2vw;
+    }
+    .pre-footer p{
+        font-size: 2.2vw;
+    }
+    .eventsubtitle-wrap {
+        padding: 1vw 1.5vw;
+        bottom: 17vw;
+        right: 0;
+    }
+    .event-title{
+        font-size: 3vw;
+    }
+    .shopsubtitle-wrap{
+        padding: 1vw 1.5vw;
+        top: 6vw;
+        right: 3%;
+    }
+    .merch_item p{
+        font-size: 2.2vw;
+    }
+    .shop_footer p{
+        font-size: 3.5vw;
+    }
+    .artistsubtitle-wrap {
+        padding: 1vw 1.5vw;
+        top: 12vw;
+        right: 11%;
+    }
+    .newssubtitle-wrap {
+        padding: 1vw 1.5vw;
+        top: 11vw;
+        left: 13%;
+    }
+    .news_content-title{
+        font-size: 3vw;
+    }
+    .news-text{
+        width: 100%;
+        font-size: 2.2vw;
+        padding-top: 2%;
+    }
+    .research_caption{
+        font-size: 1.8vw;
+    }
+    .volsubtitle-wrap{
+        padding: 1vw 1.5vw;
+        top: 11.5vw;
+        left: 35%
+    }
+    .volunteers_desc{
+        font-size: 2.2vw;
+    }
+    .form-label {
+        font-size: 2.5vw;
+    }
+    .popup-container {
+        height: 50vw;
+    }
+    .popup-title {
+        font-size: 4.8vw;
+        margin-bottom: 2vw;
+    }
+    .form-input,
+    .form-select {
+        width: 70%;
+        height: 3.5vw;
+        font-size: 2.2vw;
+        border-radius: 0.25vw;
+    }
+    .counter-btn {
+        font-size: 2.5vw;
+        width: 4vw;
+    }
+    .counter-input {
+        font-size: 2.2vw;
+    }
+    .popup-btn p{
+        font-size: 2.5vw;
+        width: 40%;
+        padding: 1.2vw 0;
+    }
+    .form-note{
+        font-size: 1.8vw;
+    }
+}

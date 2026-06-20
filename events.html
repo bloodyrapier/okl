@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="javascripts/main.js"></script>
+    <script src="javascripts/popups.js"></script>
+    <title>Мероприятия</title>
+</head>
+<body>
+    <div class="main-screen" style="background-color: #F79F41;">
+        <header class="main-screen_header">
+            <nav class="main-screen_nav">
+                <a href="events.html">мероприятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волонтёрство</a>
+            </nav>
+            <button class="burger-btn" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="events.html">меропри - <br>ятия</a>
+                <a href="shop.html">магазин</a>
+                <a href="artists.html">артисты</a>
+                <a href="index.html">лого</a>
+                <a href="news.html">новости</a>
+                <a href="#" class="buy-tickets">билеты</a>
+                <a href="volunteer.html">волон - <br>тёрство</a>
+            </div>
+        </header>
+        <div class="main-screen_circles">
+            <span class="circle_orange circle-1"></span>
+            <span class="circle_orange circle-2"></span>
+            <span class="circle_orange circle-3"></span>
+            <span class="circle_orange circle-4"></span>
+            <span class="circle_orange circle-5"></span>
+            <span class="circle_orange circle-6"></span>
+            <span class="circle_orange circle-7"></span>
+            <span class="circle_orange circle-8"></span>
+            <span class="circle_orange circle-9"></span>
+            <span class="circle_orange circle-10"></span>
+            <span class="circle_orange circle-11"></span>
+            <span class="circle_orange circle-12"></span>
+            <span class="circle_orange circle-13"></span>
+        </div>
+        <div class="main-screen_content">
+            <div class="title-wrap eventtitle">
+                <div class="main-screen_title event_title">Мероприятия</div>
+            </div>
+            <div class="eventsubtitle-wrap">
+                <span class="main-screen_subtitle">события связанные с нашим фестивалем</span>
+            </div>
+        </div>
+    </div>
+    <div class="events-container">
+        <div class="event-title">
+            Мастер классы
+        </div>
+        <div class="event-content">
+            <img src="img/poster4.png" class="poster4">
+            <img src="img/poster5.png" class="poster5">
+            <img src="img/poster6.png" class="poster6">
+        </div>
+        <a href="#" class="btn alert" style="background-color: #000;">Записаться</a>
+    </div>
+    <div class="events-container">
+        <div class="event-title">
+            Туры
+        </div>
+        <div class="event-content">
+            <img src="img/poster7.svg" class="poster7">
+            <img src="img/poster8.svg" class="poster8">
+            <img src="img/poster9.svg" class="poster9">
+        </div>
+        <a href="#" class="btn alert" style="background-color: #000;">Записаться</a>
+    </div>
+        <div class="events-container">
+        <div class="event-title">
+            Шоу
+        </div>
+        <div class="event-content">
+            <img src="img/poster16.svg" class="poster16">
+            <img src="img/poster17.svg" class="poster17">
+            <img src="img/poster18.svg" class="poster18">
+        </div>
+        <a href="#" class="btn alert" style="background-color: #000;">Записаться</a>
+    </div>
+    <div class="events-container">
+        <div class="event-title">
+            Мотивация
+        </div>
+        <div class="event-content">
+            <img src="img/poster10.svg" class="poster10">
+            <img src="img/poster11.svg" class="poster11">
+            <img src="img/poster12.svg" class="poster12">
+        </div>
+        <a href="#" class="btn alert" style="background-color: #000;">Записаться</a>
+    </div>
+      <div class="events-container">
+        <div class="event-title">
+            Реклама
+        </div>
+        <div class="event-content">
+            <img src="img/poster13.svg" class="poster13">
+            <img src="img/poster14.svg" class="poster14">
+            <img src="img/poster15.svg" class="poster15">
+        </div>
+        <a href="#" class="btn alert" style="background-color: #000;">Записаться</a>
+    </div>
+    <div class="merch-ad">
+        <div class="merch_title">Мерч фестиваля уже <br> доступен в продаже </div>
+        <a href="shop.html" class="btn" style="background-color: #000;">Перейти</a>
+    </div>
+    <div class="footer">
+        <div class="footer_col">
+            <p class="footer_label">Следите за нами:</p>
+            <div class="footer_socials">
+                <img src="img/tg.png">
+                <img src="img/ok.png">
+                <img src="img/vk.png">
+            </div>
+        </div>
+
+        <div class="footer_col">
+            <p class="footer_label">Связаться:</p>
+            <p class="footer_text">+79674460907</p>
+            <p class="footer_text">sh.barb@icloud.com</p>
+        </div>
+
+        <div class="footer_col">
+            <p class="footer_label">Автор:</p>
+            <p class="footer_text">Шарикова Варвара</p>
+        </div>
+    </div>
+    <div id="popup-tickets" class="popup-overlay">
+        <div class="popup-container">
+        <div class="popup-title">БИЛЕТЫ</div>
+            <div class="popup-form">
+                <div class="form-group">
+                    <label class="form-label">Выберите мероприятие</label>
+                    <select class="form-select">
+                        <option disabled selected hidden></option>
+                        <option>Москва (5 — 8 июля 2026)</option>
+                        <option>Казань (11 — 14 июля 2026)</option>
+                        <option>Челябинск (17 — 20 июля 2026)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <p class="form-label">Количество билетов</p>
+                    <div class="quantity-counter">
+                    <button type="button" class="counter-btn">-</button>
+                    <span class="counter-input">1</span>
+                    <button type="button" class="counter-btn">+</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <p class="form-label">Введите вашу почту</p>
+                    <input type="email" class="form-input">
+                </div>
+                <p class="checkbox-label">
+                    <input type="checkbox" class="checkbox-custom">
+                    <span class="checkbox-text">Я согласен с обработкой персональных данных</span>
+                </p>
+                    <div class="popup-btn send">
+                    <p>Купить</p>
+                    </div>
+                <p class="form-note">*Уже отправили вам письмо с формой для оплаты билетов.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
